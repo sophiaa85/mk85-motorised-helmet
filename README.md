@@ -28,4 +28,14 @@ scaled to 105% to ensure that it fit my head with the foam padding
 - sound effects and speaker (DFPlayer Mini MP3 & 32GB MicroSD & 3W speaker & 1kohm resistor)
 - power supplies (4x AA Battery pack (6V) which connects to the MG90S Servos), (9V Battery & Clip, connects to arduino nano pins which powers the brain, lights, voice chip, MP3 player independently)
 
-
+## 4. Arduino IDE
+- resources:
+- learning arduno C++ basics:
+- https://docs.arduino.cc/built-in-examples/
+- https://www.youtube.com/playlist?list=PLGs0VKk2DiYw-L-RibttcvK-WBZm8WLEP
+- learning easing kinematics:
+- https://easings.net/#easeInOutSine
+- https://dronebotworkshop.com/servo-motors-with-arduino/
+- understanding DFPlayer mini & voice recognition:
+- https://wiki.dfrobot.com/dfr0299
+- https://github.com/elechouse/VoiceRecognitionV3
